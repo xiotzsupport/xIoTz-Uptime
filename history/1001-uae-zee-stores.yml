@@ -1,7 +1,7 @@
 url: https://zeestores-endpoint.xiotz.com/app/login?
-status: down
-code: 503
-responseTime: 739
-lastUpdated: 2026-11-29T03:43:28.584Z
+status: up
+code: 200
+responseTime: 1353
+lastUpdated: 2026-11-29T23:13:19.807Z
 startTime: 2026-03-07T18:42:57.341Z
 generator: Upptime <https://github.com/upptime/upptime>
